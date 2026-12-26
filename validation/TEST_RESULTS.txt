@@ -1,0 +1,315 @@
+V4: local tests only; SDK installation unavailable; Windows untested.
+TAP version 13
+# (node:605) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:605) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of [PROJECT]/src/generator.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to [PROJECT]/package.json.
+# Subtest: every split boundary including dollar pairs, CRLF, fences and inline code
+ok 1 - every split boundary including dollar pairs, CRLF, fences and inline code
+  ---
+  duration_ms: 5.447282
+  type: 'test'
+  ...
+# Subtest: character-by-character streaming and newline delivery
+ok 2 - character-by-character streaming and newline delivery
+  ---
+  duration_ms: 0.673415
+  type: 'test'
+  ...
+# Subtest: uses one existing handle; repairs before sending, history unmodified
+ok 3 - uses one existing handle; repairs before sending, history unmodified
+  ---
+  duration_ms: 0.485167
+  type: 'test'
+  ...
+# Subtest: preserves reasoning and markers, repairs only final text
+ok 4 - preserves reasoning and markers, repairs only final text
+  ---
+  duration_ms: 0.664733
+  type: 'test'
+  ...
+# Subtest: no loaded model, no load or generation
+ok 5 - no loaded model, no load or generation
+  ---
+  duration_ms: 0.684201
+  type: 'test'
+  ...
+# Subtest: multiple models require explicit identifier
+ok 6 - multiple models require explicit identifier
+  ---
+  duration_ms: 0.187828
+  type: 'test'
+  ...
+# Subtest: explicit identifier selects exact existing model
+ok 7 - explicit identifier selects exact existing model
+  ---
+  duration_ms: 0.216831
+  type: 'test'
+  ...
+# Subtest: cancel discards buffered line, does not regenerate
+ok 8 - cancel discards buffered line, does not regenerate
+  ---
+  duration_ms: 0.545106
+  type: 'test'
+  ...
+# Subtest: tool definitions and ordered events passed through, no tool execution by plugin
+ok 9 - tool definitions and ordered events passed through, no tool execution by plugin
+  ---
+  duration_ms: 0.608579
+  type: 'test'
+  ...
+# Subtest: repair disabled gives original fragments
+ok 10 - repair disabled gives original fragments
+  ---
+  duration_ms: 0.346051
+  type: 'test'
+  ...
+# Subtest: explicit sampling is forwarded unchanged
+ok 11 - explicit sampling is forwarded unchanged
+  ---
+  duration_ms: 0.266414
+  type: 'test'
+  ...
+# normalize ~425000 chars: 64.6 ms
+# (node:606) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:606) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of [PROJECT]/src/normalize.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to [PROJECT]/package.json.
+# Subtest: normalization case 1
+ok 12 - normalization case 1
+  ---
+  duration_ms: 16.2574
+  type: 'test'
+  ...
+# Subtest: normalization case 2
+ok 13 - normalization case 2
+  ---
+  duration_ms: 1.342414
+  type: 'test'
+  ...
+# Subtest: normalization case 3
+ok 14 - normalization case 3
+  ---
+  duration_ms: 2.403923
+  type: 'test'
+  ...
+# Subtest: normalization case 4
+ok 15 - normalization case 4
+  ---
+  duration_ms: 0.406341
+  type: 'test'
+  ...
+# Subtest: normalization case 5
+ok 16 - normalization case 5
+  ---
+  duration_ms: 0.234116
+  type: 'test'
+  ...
+# Subtest: normalization case 6
+ok 17 - normalization case 6
+  ---
+  duration_ms: 0.553458
+  type: 'test'
+  ...
+# Subtest: normalization case 7
+ok 18 - normalization case 7
+  ---
+  duration_ms: 0.200967
+  type: 'test'
+  ...
+# Subtest: normalization case 8
+ok 19 - normalization case 8
+  ---
+  duration_ms: 0.076813
+  type: 'test'
+  ...
+# Subtest: normalization case 9
+ok 20 - normalization case 9
+  ---
+  duration_ms: 0.462193
+  type: 'test'
+  ...
+# Subtest: normalization case 10
+ok 21 - normalization case 10
+  ---
+  duration_ms: 0.45327
+  type: 'test'
+  ...
+# Subtest: normalization case 11
+ok 22 - normalization case 11
+  ---
+  duration_ms: 0.149701
+  type: 'test'
+  ...
+# Subtest: normalization case 12
+ok 23 - normalization case 12
+  ---
+  duration_ms: 0.17589
+  type: 'test'
+  ...
+# Subtest: normalization case 13
+ok 24 - normalization case 13
+  ---
+  duration_ms: 0.05353
+  type: 'test'
+  ...
+# Subtest: normalization case 14
+ok 25 - normalization case 14
+  ---
+  duration_ms: 0.135641
+  type: 'test'
+  ...
+# Subtest: normalization case 15
+ok 26 - normalization case 15
+  ---
+  duration_ms: 0.055352
+  type: 'test'
+  ...
+# Subtest: normalization case 16
+ok 27 - normalization case 16
+  ---
+  duration_ms: 0.042393
+  type: 'test'
+  ...
+# Subtest: normalization case 17
+ok 28 - normalization case 17
+  ---
+  duration_ms: 0.035292
+  type: 'test'
+  ...
+# Subtest: normalization case 18
+ok 29 - normalization case 18
+  ---
+  duration_ms: 0.092507
+  type: 'test'
+  ...
+# Subtest: normalization case 19
+ok 30 - normalization case 19
+  ---
+  duration_ms: 0.041962
+  type: 'test'
+  ...
+# Subtest: normalization case 20
+ok 31 - normalization case 20
+  ---
+  duration_ms: 0.040409
+  type: 'test'
+  ...
+# Subtest: normalization case 21
+ok 32 - normalization case 21
+  ---
+  duration_ms: 0.03368
+  type: 'test'
+  ...
+# Subtest: normalization case 22
+ok 33 - normalization case 22
+  ---
+  duration_ms: 0.476034
+  type: 'test'
+  ...
+# Subtest: normalization case 23
+ok 34 - normalization case 23
+  ---
+  duration_ms: 0.119737
+  type: 'test'
+  ...
+# Subtest: normalization case 24
+ok 35 - normalization case 24
+  ---
+  duration_ms: 0.075241
+  type: 'test'
+  ...
+# Subtest: normalization case 25
+ok 36 - normalization case 25
+  ---
+  duration_ms: 0.058056
+  type: 'test'
+  ...
+# Subtest: normalization case 26
+ok 37 - normalization case 26
+  ---
+  duration_ms: 0.063394
+  type: 'test'
+  ...
+# Subtest: normalization case 27
+ok 38 - normalization case 27
+  ---
+  duration_ms: 0.053619
+  type: 'test'
+  ...
+# Subtest: large reply completes without changing ordinary text
+ok 39 - large reply completes without changing ordinary text
+  ---
+  duration_ms: 67.893665
+  type: 'test'
+  ...
+# Subtest: V2 関数 $ f(z) $、変数 $ x,y $、実部と虚部 $ u,v $。
+ok 40 - V2 関数 $ f(z) $、変数 $ x,y $、実部と虚部 $ u,v $。
+  ---
+  duration_ms: 0.184293
+  type: 'test'
+  ...
+# Subtest: V2 $ f(x, y) $ と $ x(t) $
+ok 41 - V2 $ f(x, y) $ と $ x(t) $
+  ---
+  duration_ms: 0.307665
+  type: 'test'
+  ...
+# Subtest: V2 $ sin(x) $ と $ α, β $
+ok 42 - V2 $ sin(x) $ と $ α, β $
+  ---
+  duration_ms: 0.22952
+  type: 'test'
+  ...
+# Subtest: V2 金額 $ 20,000 $ と $ 15 $
+ok 43 - V2 金額 $ 20,000 $ と $ 15 $
+  ---
+  duration_ms: 0.065187
+  type: 'test'
+  ...
+# Subtest: V2 $f(z)$ と $x,y$
+ok 44 - V2 $f(z)$ と $x,y$
+  ---
+  duration_ms: 0.041601
+  type: 'test'
+  ...
+# Subtest: V2 `$ f(z) $`、$ x,y $
+ok 45 - V2 `$ f(z) $`、$ x,y $
+  ---
+  duration_ms: 0.112386
+  type: 'test'
+  ...
+# (node:612) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:612) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of [PROJECT]/src/options.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to [PROJECT]/package.json.
+# Subtest: defaults
+ok 46 - defaults
+  ---
+  duration_ms: 2.713861
+  type: 'test'
+  ...
+# Subtest: blank inherits
+ok 47 - blank inherits
+  ---
+  duration_ms: 0.312442
+  type: 'test'
+  ...
+# Subtest: invalid rejects
+ok 48 - invalid rejects
+  ---
+  duration_ms: 0.606237
+  type: 'test'
+  ...
+1..48
+# tests 48
+# suites 0
+# pass 48
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 415.45736

@@ -1,0 +1,20 @@
+{
+  "name": "lms-plugin-inline-math-lite-v4",
+  "version": "4.0.0",
+  "description": "Local Generator adapter with inline math cleanup before rendering.",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "dev": "lms dev",
+    "install-plugin": "lms dev --install",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@lmstudio/sdk": "1.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

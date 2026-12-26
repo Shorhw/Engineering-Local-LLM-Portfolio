@@ -1,0 +1,6 @@
+{
+  "command": "<PYTHON_EXECUTABLE>",
+  "args": [
+    "<PATH_TO_EXISTING_MCP_SCRIPT>"
+  ]
+}

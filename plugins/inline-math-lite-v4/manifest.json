@@ -1,0 +1,7 @@
+{
+  "type": "plugin",
+  "runner": "node",
+  "owner": "local",
+  "name": "inline-math-lite-v4",
+  "revision": 1
+}
